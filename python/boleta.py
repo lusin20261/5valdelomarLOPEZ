@@ -13,6 +13,7 @@ precio_del_2do_producto = input("ingresa el precio del segundo producto :")
 precio_del_2do_producto = int(precio_del_2do_producto)
 cantidad_del_segundo_producto = input("ingresa la cantidad del segundo producto: ")
 cantidad_del_segundo_producto = int (cantidad_del_segundo_producto)
+1er
 print("")
 print("====###===###===")
 print("boleta de venta")
